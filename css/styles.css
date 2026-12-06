@@ -156,7 +156,7 @@ table.hist th, table.bk th, table.ql th { background: var(--paper-2); font-weigh
 .cl-val { font-size: 1.25rem; font-weight: 600; font-variant-numeric: tabular-nums; letter-spacing: .02em; }
 .x-clock.low { background: #b3261e; }
 .x-progress { background: var(--chrome-2); }
-.x-bar { height: 100%; width: 0; background: #8db8e6; transition: width .3s; }
+.x-bar { height: 100%; width: 0; background: #7fc370; transition: width .3s; }
 
 .x-tools { display: flex; align-items: center; gap: .35rem; padding: .35rem .75rem; background: var(--paper-2); border-bottom: 1px solid var(--line); flex-wrap: wrap; }
 .tool, .flag-toggle { display: inline-flex; align-items: center; gap: .35rem; padding: .3rem .65rem; border: 1px solid var(--line); border-radius: 4px; background: var(--paper); cursor: pointer; font-size: .9rem; }
